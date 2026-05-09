@@ -1,0 +1,10 @@
+services:
+  marco-digital:
+    build: .
+    container_name: marco-digital
+    restart: unless-stopped
+    ports:
+      - "8081:80"
+    volumes:
+      - ../www:/usr/share/nginx/html
+      - ../photos:/usr/share/nginx/html/photos
